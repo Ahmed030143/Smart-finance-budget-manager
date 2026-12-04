@@ -122,7 +122,7 @@ An Android emulator, Android device or compatible desktop platform.
 Installation
 12. Clone the app’s GitHub repository:
 ```bash
-    git clone https://github.com/Ahmed030143/Smart-finance-budget-manager.git
+git clone https://github.com/Ahmed030143/Smart-finance-budget-manager.git
 
 2.Change to the relevant project folder:
     cd Smart-finance-budget-manager
