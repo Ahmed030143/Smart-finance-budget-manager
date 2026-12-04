@@ -120,21 +120,18 @@ Included with Flutter, there is also a Dart SDK.
 Android Studio or Visual Studio Code.
 An Android emulator, Android device or compatible desktop platform.
 Installation
-1. Clone the app’s GitHub repository:
+12. Clone the app’s GitHub repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/finora-smart-finance-manager.git
-```
-2. Change to the relevant project folder:
-```bash
-cd finora-smart-finance-manager
-```
-3. Install project dependencies:
-```bash
-flutter pub get
-```
-4. Execute the app:
-```bash
-flutter run
+    git clone https://github.com/Ahmed030143/Smart-finance-budget-manager.git
+
+2.Change to the relevant project folder:
+    cd Smart-finance-budget-manager
+
+3.Install project dependencies:
+    flutter pub get
+
+4.Execute the app:
+    flutter run
 ```
 Current App Constraints
 Whilst the app is currently fully working, it utilises in-memory data handling.
